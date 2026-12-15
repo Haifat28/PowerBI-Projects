@@ -11,7 +11,7 @@ This project focuses on analyzing customer orders using Microsoft Power BI to un
 - Interactive Dashboard
 
 ## Dashboard Preview
-![Customer Dashboard](d.png)
+![Customer Dashboard](project-2.png)
  
 ## Key Objectives
 - Analyze customer order patterns.
@@ -21,7 +21,7 @@ This project focuses on analyzing customer orders using Microsoft Power BI to un
 - Present meaningful business insights.
 
 ## Files Included
-- Power BI report file (.pbix)
+- Project 2.pbix
 - Dashboard screenshot
 
 ## Skills Demonstrated
