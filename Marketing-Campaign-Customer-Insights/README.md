@@ -11,7 +11,8 @@ This project focuses on analyzing marketing campaign data using Microsoft Power 
 - Interactive Dashboard
 
 ## Dashboard Preview
-![Marketing Dasboard](project-7.png)
+![Marketing Dasboard](project-7(1).png)
+![Marketing Dasboard](project-7(2).png)
 
 ## Key Objectives
 - Analyze marketing campaign performance.
