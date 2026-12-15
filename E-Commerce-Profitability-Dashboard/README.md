@@ -11,7 +11,7 @@ This project focuses on analyzing e-commerce sales data using Microsoft Power BI
 - Interactive Dashboard
 
 ## Dashboard Preview
-project-8.png
+![Project 8 Dashboard](project-8.png)
 
 ## Key Objectives
 - Analyze total sales performance.
